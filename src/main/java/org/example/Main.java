@@ -94,16 +94,16 @@ public class Main {
                     switch (option) {
                         case 1:
                             System.out.println("Назва товару:");
-                            String name = scanner.next();
-                            List<Product> foundProductsByName = products.stream().filter(product -> product.getName().equals(name)).toList();
+                            String name = (scanner.next()).toLowerCase();
+                            List<Product> foundProductsByName = products.stream().filter(product -> product.getName().toLowerCase().equals(name)).toList();
                             for (Product product : foundProductsByName) {
                                 System.out.println(product);
                             }
                             break;
                         case 2:
                             System.out.println("Категорія товару:");
-                            String category = scanner.next();
-                            List<Product> foundProductsByCategory = products.stream().filter(product -> product.getCategory().getName().equals(category)).toList();
+                            String category = (scanner.next()).toLowerCase();
+                            List<Product> foundProductsByCategory = products.stream().filter(product -> product.getCategory().getName().toLowerCase().equals(category)).toList();
                             for (Product product : foundProductsByCategory) {
                                 System.out.println(product);
                             }
